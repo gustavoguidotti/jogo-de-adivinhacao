@@ -1,0 +1,71 @@
+/* !!! GERADO POR IA !!! */
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fff;
+}
+
+/* Cabeçalho */
+header {
+    margin-top: 40px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    text-align: center;
+}
+
+/* Conteúdo principal */
+main {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Texto explicativo */
+main h2 {
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+/* Campo de entrada */
+input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Mensagens */
+#mensagem {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+#tentativas {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
