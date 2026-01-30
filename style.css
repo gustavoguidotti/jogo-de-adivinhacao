@@ -77,7 +77,8 @@ input::placeholder {
 }
 
 /* Botão */
-button#chutar {
+button#chutar,
+button#reiniciar {
     width: 100%;
     padding: 14px;
     font-size: 1rem;
@@ -90,13 +91,19 @@ button#chutar {
     transition: transform 0.15s ease, box-shadow 0.3s ease;
 }
 
-button#chutar:hover {
+button#chutar:hover,
+button#reiniciar:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(167, 139, 250, 0.5);
 }
 
+button#chutar:active,
 button#chutar:active {
     transform: scale(0.96);
+}
+
+.hidden {
+    display: none;
 }
 
 /* Mensagens */
